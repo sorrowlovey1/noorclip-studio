@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NoorClip AI Studio — Custom AI Product Commercials &amp; Ad Videos</title>
+  <meta name="description" content="Studio-grade custom AI commercial &amp; product ad videos for GCC, Singapore, US &amp; EU brands. 24-48h delivery. Zero shipping. Arabic, English, Chinese &amp; German." />
+  <style>
+    :root {
+      --bg: #08090c;
+      --bg-card: #11131a;
+      --border: rgba(255, 255, 255, 0.08);
+      --gold: #e5b85b;
+      --emerald: #1ec997;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans Arabic", Roboto, sans-serif;
+      background: radial-gradient(circle at 15% 10%, rgba(229,184,91,0.13), transparent 38%),
+                  radial-gradient(circle at 85% 20%, rgba(30,201,151,0.10), transparent 36%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 9, 12, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; }
+    .brand-dot {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--emerald));
+      box-shadow: 0 0 14px rgba(229,184,91,0.65);
+    }
+    .nav-links { display: flex; align-items: center; gap: 18px; }
+    .nav-link { font-size: 0.9rem; color: var(--muted); font-weight: 600; transition: color 0.15s; }
+    .nav-link:hover { color: var(--gold); }
+    @media (max-width: 720px) { .nav-links { display: none; } }
+    .lang-switch {
+      display: flex; gap: 6px; background: var(--bg-card); padding: 4px;
+      border-radius: 999px; border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.85rem;
+      cursor: pointer; font-weight: 600; transition: all 0.2s;
+    }
+    .lang-btn.active { background: linear-gradient(135deg, var(--gold), #c89a3d); color: #0b0c10; }
+    .hero { padding: 78px 0 46px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 16px; border-radius: 999px;
+      background: rgba(30,201,151,0.12); border: 1px solid rgba(30,201,151,0.3);
+      color: var(--emerald); font-size: 0.88rem; font-weight: 600; margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+      font-weight: 850; line-height: 1.15; max-width: 920px; margin: 0 auto 20px;
+    }
+    .accent {
+      background: linear-gradient(90deg, var(--gold), #f8dfa0, var(--emerald));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { max-width: 690px; margin: 0 auto 34px; color: var(--muted); font-size: 1.08rem; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 28px; border-radius: 12px; font-weight: 700; font-size: 0.98rem;
+      cursor: pointer; transition: transform 0.15s, opacity 0.15s; border: 0;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.96; }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), #c79a3d); color: #090a0d; box-shadow: 0 10px 28px rgba(229,184,91,0.28); }
+    .btn-secondary { background: var(--bg-card); color: var(--text); border: 1px solid var(--border); }
+    .platforms-strip { margin-top: 38px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 0.88rem; font-weight: 600; }
+    .platforms-strip span { padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); }
+    section { padding: 54px 0; }
+    .section-head { text-align: center; margin-bottom: 36px; }
+    .section-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; margin-bottom: 10px; }
+    .section-head p { color: var(--muted); max-width: 640px; margin: 0 auto; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .sample-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .sample-card:hover { border-color: rgba(229,184,91,0.55); transform: translateY(-4px); }
+    .video-wrap {
+      position: relative; width: 100%; aspect-ratio: 9 / 16; background: #000; overflow: hidden;
+    }
+    .video-wrap video {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .sample-tag {
+      position: absolute; top: 12px; inset-inline-start: 12px;
+      background: rgba(8,9,12,0.72); backdrop-filter: blur(8px);
+      border: 1px solid rgba(229,184,91,0.45); color: var(--gold);
+      font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      pointer-events: none;
+    }
+    .sample-meta { padding: 18px 20px 20px; }
+    .sample-meta h3 { font-size: 1.06rem; margin-bottom: 6px; color: var(--text); }
+    .sample-meta p { font-size: 0.89rem; color: var(--muted); }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 26px; transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: rgba(229,184,91,0.45); transform: translateY(-3px); }
+    .card .icon { font-size: 1.7rem; margin-bottom: 12px; display: block; }
+    .card h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .price-card { position: relative; display: flex; flex-direction: column; }
+    .price-card.featured {
+      background: linear-gradient(180deg, rgba(229,184,91,0.10), var(--bg-card));
+      border-color: rgba(229,184,91,0.55); box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+    .pop-tag {
+      position: absolute; top: -12px; inset-inline-end: 20px;
+      background: var(--gold); color: #0a0b0e; font-weight: 800; font-size: 0.78rem;
+      padding: 4px 12px; border-radius: 999px;
+    }
+    .price { font-size: 2.5rem; font-weight: 850; margin: 14px 0 4px; color: var(--gold); }
+    .price small { font-size: 0.95rem; color: var(--muted); font-weight: 500; }
+    .sar-note { color: var(--emerald); font-size: 0.85rem; margin-bottom: 18px; font-weight: 600; }
+    .features { list-style: none; margin: 0 0 24px; flex: 1; }
+    .features li { padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.94rem; display: flex; gap: 10px; }
+    .features li::before { content: "✓"; color: var(--emerald); font-weight: 800; }
+    .step-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 36px; height: 36px; border-radius: 10px;
+      background: rgba(229,184,91,0.15); color: var(--gold); font-weight: 800; margin-bottom: 14px;
+    }
+    .faq-list { max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    details { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; }
+    summary { cursor: pointer; font-weight: 700; }
+    details p { margin-top: 10px; color: var(--muted); font-size: 0.94rem; }
+    .contact-strip {
+      text-align: center; background: linear-gradient(135deg, rgba(229,184,91,0.12), rgba(30,201,151,0.08));
+      border: 1px solid rgba(229,184,91,0.35); border-radius: var(--radius); padding: 38px 24px; margin-top: 20px;
+    }
+    .contact-strip h2 { font-size: 1.7rem; margin-bottom: 10px; }
+    .contact-strip p { color: var(--muted); max-width: 580px; margin: 0 auto 22px; }
+    footer { border-top: 1px solid var(--border); padding: 36px 0 54px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="brand-dot"></span><span>NoorClip AI Studio</span></div>
+      <div class="nav-links">
+        <a href="#samples" class="nav-link" data-i18n="navSamples"></a>
+        <a href="#pricing" class="nav-link" data-i18n="navPricing"></a>
+        <a href="#faq" class="nav-link" data-i18n="navFaq"></a>
+      </div>
+      <div class="lang-switch" role="tablist">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">العربية</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge" data-i18n="badge"></div>
+      <h1 data-i18n-html="heroTitle"></h1>
+      <p data-i18n="heroDesc"></p>
+      <div class="cta-row">
+        <a id="cta-primary" class="btn btn-primary" data-i18n="ctaFree"></a>
+        <a href="#samples" class="btn btn-secondary" data-i18n="ctaWatch"></a>
+      </div>
+      <div class="platforms-strip">
+        <span>Dubai · Riyadh · Doha · Kuwait</span>
+        <span>Singapore · US · UK · EU</span>
+        <span>TikTok · Snapchat · Reels</span>
+        <span>Zero Shipping · 24–48h</span>
+      </div>
+    </section>
+
+    <section id="samples">
+      <div class="section-head">
+        <h2 data-i18n="samplesTitle"></h2>
+        <p data-i18n="samplesSub"></p>
+      </div>
+      <div class="grid-3">
+        <div class="sample-card">
+          <div class="video-wrap">
+            <span class="sample-tag" data-i18n="sm1Tag"></span>
+            <video src="assets/sample_01_oud_perfume.mp4" poster="assets/sample_01_oud_perfume.png" controls playsinline muted loop preload="metadata"></video>
+          </div>
+          <div class="sample-meta">
+            <h3 data-i18n="sm1Title"></h3>
+            <p data-i18n="sm1Desc"></p>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="video-wrap">
+            <span class="sample-tag" data-i18n="sm2Tag"></span>
+            <video src="assets/sample_02_skincare_medspa.mp4" poster="assets/sample_02_skincare_medspa.png" controls playsinline muted loop preload="metadata"></video>
+          </div>
+          <div class="sample-meta">
+            <h3 data-i18n="sm2Title"></h3>
+            <p data-i18n="sm2Desc"></p>
+          </div>
+        </div>
+        <div class="sample-card">
+          <div class="video-wrap">
+            <span class="sample-tag" data-i18n="sm3Tag"></span>
+            <video src="assets/sample_03_luxury_jewelry.mp4" poster="assets/sample_03_luxury_jewelry.png" controls playsinline muted loop preload="metadata"></video>
+          </div>
+          <div class="sample-meta">
+            <h3 data-i18n="sm3Title"></h3>
+            <p data-i18n="sm3Desc"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="section-head">
+        <h2 data-i18n="whyTitle"></h2>
+        <p data-i18n="whySub"></p>
+      </div>
+      <div class="grid-4">
+        <div class="card"><span class="icon">🎥</span><h3 data-i18n="w1t"></h3><p data-i18n="w1d"></p></div>
+        <div class="card"><span class="icon">🌍</span><h3 data-i18n="w2t"></h3><p data-i18n="w2d"></p></div>
+        <div class="card"><span class="icon">⚡</span><h3 data-i18n="w3t"></h3><p data-i18n="w3d"></p></div>
+        <div class="card"><span class="icon">💎</span><h3 data-i18n="w4t"></h3><p data-i18n="w4d"></p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="section-head">
+        <h2 data-i18n="priceTitle"></h2>
+        <p data-i18n="priceSub"></p>
+      </div>
+      <div class="grid-3">
+        <div class="card price-card">
+          <h3 data-i18n="p1Name"></h3>
+          <div class="price">$199 <small data-i18n="oneTime"></small></div>
+          <div class="sar-note" data-i18n="p1Sar"></div>
+          <ul class="features" data-i18n-list="p1List"></ul>
+          <a id="pay-starter" class="btn btn-secondary" data-i18n="btnStart"></a>
+        </div>
+        <div class="card price-card featured">
+          <div class="pop-tag" data-i18n="popular"></div>
+          <h3 data-i18n="p2Name"></h3>
+          <div class="price">$499 <small data-i18n="perMo"></small></div>
+          <div class="sar-note" data-i18n="p2Sar"></div>
+          <ul class="features" data-i18n-list="p2List"></ul>
+          <a id="pay-growth" class="btn btn-primary" data-i18n="btnStart"></a>
+        </div>
+        <div class="card price-card">
+          <h3 data-i18n="p3Name"></h3>
+          <div class="price">$999 <small data-i18n="perMo"></small></div>
+          <div class="sar-note" data-i18n="p3Sar"></div>
+          <ul class="features" data-i18n-list="p3List"></ul>
+          <a id="pay-scale" class="btn btn-secondary" data-i18n="btnStart"></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="section-head"><h2 data-i18n="stepTitle"></h2></div>
+      <div class="grid-3">
+        <div class="card"><div class="step-num">01</div><h3 data-i18n="s1t"></h3><p data-i18n="s1d"></p></div>
+        <div class="card"><div class="step-num">02</div><h3 data-i18n="s2t"></h3><p data-i18n="s2d"></p></div>
+        <div class="card"><div class="step-num">03</div><h3 data-i18n="s3t"></h3><p data-i18n="s3d"></p></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head"><h2 data-i18n="faqTitle"></h2></div>
+      <div class="faq-list">
+        <details open><summary data-i18n="f1q"></summary><p data-i18n="f1a"></p></details>
+        <details><summary data-i18n="f2q"></summary><p data-i18n="f2a"></p></details>
+        <details><summary data-i18n="f3q"></summary><p data-i18n="f3a"></p></details>
+      </div>
+      <div class="contact-strip">
+        <h2 data-i18n="cTitle"></h2>
+        <p data-i18n="cDesc"></p>
+        <a id="cta-bottom" class="btn btn-primary" data-i18n="cBtn"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><p data-i18n="footerText"></p></div></footer>
+
+  <script>
+    // === CONFIG: 收到专属 WhatsApp 号码或 Whop 链接后，把下面链接直接替换即可 ===
+    const CONFIG = {
+      contactEmail: 'wangxiaoliang110@gmail.com',
+      whatsappNumber: '', // 例：'971501234567' 或 '6591234567'（留空时自动跳转邮件）
+      checkoutStarter: '',
+      checkoutGrowth:  '',
+      checkoutScale:   '',
+    };
+
+    function contactHref(subject, body) {
+      if (CONFIG.whatsappNumber) {
+        return 'https://wa.me/' + CONFIG.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent(body || subject);
+      }
+      return 'mailto:' + CONFIG.contactEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body || '');
+    }
+
+    const I18N = {
+      en: {
+        dir: 'ltr',
+        navSamples: 'Samples',
+        navPricing: 'Pricing',
+        navFaq: 'FAQ',
+        badge: '✨ Free 10–15s Custom AI Sample Using Your Real Product Before You Pay',
+        heroTitle: 'Studio-Grade <span class="accent">Custom AI Product Videos</span> Without $5,000 Shoots',
+        heroDesc: 'Send 2 product photos. Our dedicated production studio delivers cinematic, ad-ready AI commercials for TikTok, Snapchat, Instagram Reels, Shopify & Amazon — in English, Gulf Arabic, Chinese, or German.',
+        ctaFree: 'Claim 1 Free Custom Sample →',
+        ctaWatch: 'Watch 9:16 Samples',
+        samplesTitle: '9:16 Commercial Visual Showcase',
+        samplesSub: 'Cinema-grade lighting, smoke, water caustics & macro textures — crafted from product concepts with zero physical shoots.',
+        sm1Tag: 'Oud & Perfume',
+        sm1Title: 'Luxury Gulf Oud Commercial',
+        sm1Desc: 'Matte-black & gold crystal bottle, dark volcanic stone, luminous golden incense smoke. Built for Dubai, Riyadh, Doha & Kuwait fragrance ads.',
+        sm2Tag: 'Skincare & Medspa',
+        sm2Title: 'Editorial Serum & Clinic Visual',
+        sm2Desc: 'Frosted amber glass, wet travertine marble, morning sunlight caustics. Tailored for beauty brands, skincare DTC & aesthetic clinics.',
+        sm3Tag: 'Jewelry & Watches',
+        sm3Title: 'High-Jewelry & Timepiece Teaser',
+        sm3Desc: '18k gold emerald-cut diamonds & rose-gold watch on obsidian velvet with champagne rim flares. Ready for Reels, Snap & VIP WhatsApp drops.',
+        whyTitle: 'Built for High-Margin Brands & White-Label Agencies',
+        whySub: 'Cinema visuals, rapid A/B ad hooks, and a fraction of local studio costs with dedicated human art direction.',
+        w1t: 'Zero Shipping Needed',
+        w1d: 'Transform existing product photos into luxury macro shots, smoke/water physics, and lifestyle scenes.',
+        w2t: 'Multi-Language Native',
+        w2d: 'Natural English, Saudi/Gulf Arabic, Chinese, or German voiceovers and dynamic captions tailored to local taste.',
+        w3t: '24–48h Fast Turnaround',
+        w3d: 'Test 5× more ad creative hooks every week without waiting weeks for studios or physical samples.',
+        w4t: 'Transparent & White-Label',
+        w4d: 'Full commercial usage rights with zero studio watermarks. Pay securely via card, Apple Pay or Payoneer.',
+        priceTitle: 'Custom AI Video Packages',
+        priceSub: 'Clear pricing. No hidden fees. Cancel monthly plans anytime.',
+        oneTime: 'one-time',
+        perMo: '/ mo',
+        popular: 'BEST VALUE',
+        btnStart: 'Order This Pack',
+        p1Name: 'Starter · Trial Pack',
+        p1Sar: '≈ 730 AED / 745 SAR · 3 Custom Ads',
+        p1List: ['3 custom AI product commercials (15–30s)', '9:16 vertical + 16:9 horizontal export', 'English, Gulf Arabic or Chinese captions', '48h delivery + 1 revision round'],
+        p2Name: 'Growth · Monthly Brand',
+        p2Sar: '≈ 1,830 AED / 1,870 SAR / mo · 10 Ads',
+        p2List: ['10 custom AI ad commercials / month', 'Multiple opening hooks for A/B ad testing', 'Native voiceover + custom sound design', '24–48h priority delivery + commercial rights'],
+        p3Name: 'Scale · Agency White-Label',
+        p3Sar: '≈ 3,665 AED / 3,745 SAR / mo · 25 Ads',
+        p3List: ['25 custom AI product commercials / month', 'Dedicated producer + white-label delivery', 'Multi-language (EN / AR / ZH / DE)', 'Built for GCC, SG & global agencies'],
+        stepTitle: 'How It Works',
+        s1t: 'Share 1 Product Link',
+        s1d: 'Reply to our WhatsApp / IG DM or email with 1 product link or 2 clear photos.',
+        s2t: 'Review Your Free Sample',
+        s2d: 'Within 24 hours we deliver a 10–15s custom AI commercial built around your real product.',
+        s3t: 'Launch & Scale Creatives',
+        s3d: 'Love the visual quality? Pick a pack via Visa / Apple Pay / Payoneer and get fresh ads weekly.',
+        faqTitle: 'Frequently Asked Questions',
+        f1q: 'Do I have to ship physical inventory to you?',
+        f1a: 'No. Clean product photos from your website or Instagram are all we need to produce cinematic commercial scenes.',
+        f2q: 'Can we white-label your videos for our agency clients?',
+        f2a: 'Yes. Zero studio watermarks — you receive clean master MP4s with full commercial rights.',
+        f3q: 'What payment methods do you accept?',
+        f3a: 'Visa, Mastercard, Apple Pay checkout links, or Payoneer USD/EUR bank invoice for B2B agencies.',
+        cTitle: 'Ready to see your own product in 9:16 cinema quality?',
+        cDesc: 'Send 1 product link or 2 photos. We reply with a free 10–15s custom AI ad sample within 24 hours.',
+        cBtn: 'Request My Free Sample →',
+        footerText: '© 2026 NoorClip AI Studio · Custom AI Commercial & Product Video Production · UAE / Saudi / Qatar / Kuwait / Singapore',
+      },
+      ar: {
+        dir: 'rtl',
+        navSamples: 'أعمالنا',
+        navPricing: 'الباقات',
+        navFaq: 'الأسئلة',
+        badge: '✨ عينة فيديو إعلاني مجانية لمنتجك الحقيقي قبل أي دفع',
+        heroTitle: 'فيديوهات إعلانية <span class="accent">بالذكاء الاصطناعي</span> بجودة سينمائية بدون تكلفة التصوير',
+        heroDesc: 'أرسل صورتين فقط لمنتجك، ونحوّلها إلى إعلان فيديو فاخر جاهز لـ TikTok وSnapchat وInstagram Reels بلهجة خليجية طبيعية أو بالإنجليزية.',
+        ctaFree: 'اطلب عينة مجانية (10–15 ثانية) ←',
+        ctaWatch: 'شاهد النماذج',
+        samplesTitle: 'نماذج إعلانات عمودية 9:16',
+        samplesSub: 'إضاءة استوديو فاخرة، دخان عود، وانعكاسات ماء واقعية — بدون شحن منتجات أو تصوير تقليدي.',
+        sm1Tag: 'عود وعطور',
+        sm1Title: 'إعلان عود وعطور خليجية فاخرة',
+        sm1Desc: 'زجاجة سوداء وذهبية على حجر بركاني مع دخان العود الذهبي — مثالي لعلامات العطور في دبي والرياض والدوحة والكويت.',
+        sm2Tag: 'عناية وتجميل',
+        sm2Title: 'إعلان سيروم وعيادات تجميل',
+        sm2Desc: 'إضاءة صباحية ناعمة وقطرات ماء على رخام فاخر — مصمم لمتاجر التجميل وعيادات الجلدية والتجميل.',
+        sm3Tag: 'مجوهرات وساعات',
+        sm3Title: 'إعلان مجوهرات وساعات فاخرة',
+        sm3Desc: 'ألماس وذهب عيار 18 مع ساعة فاخرة على مخمل أسود وإضاءة سينمائية جاهزة للإعلانات الممولة.',
+        whyTitle: 'مصمم لمتاجر الخليج والوكالات الإعلانية',
+        whySub: 'إخراج فني احترافي مع قوة الذكاء الاصطناعي لسرعة فائقة وتكلفة أقل بكثير من الاستوديوهات التقليدية.',
+        w1t: 'بدون شحن المنتجات',
+        w1d: 'نستخدم صور متجرك الحالية لإنتاج لقطات ماكرو، بخار عود، إضاءة فاخرة ومشاهد واقعية.',
+        w2t: 'لهجة سعودية وخليجية',
+        w2d: 'تعليق صوتي وعناوين جذابة باللهجة الخليجية أو الإنجليزية بما يناسب ذوق السوق الخليجي.',
+        w3t: 'تسليم خلال 24–48 ساعة',
+        w3d: 'اختبر أضعاف الأفكار الإعلانية كل أسبوع دون انتظار أسابيع للتصوير والمونتاج.',
+        w4t: 'حقوق تجارية كاملة',
+        w4d: 'ملفات نظيفة بدون علامات مائية مع دفع آمن عبر Visa وMastercard وApple Pay وPayoneer.',
+        priceTitle: 'باقات الفيديوهات الإعلانية المخصصة',
+        priceSub: 'أسعار واضحة بدون أي رسوم مخفية. يمكنك الإلغاء في أي وقت.',
+        oneTime: 'دفعة واحدة',
+        perMo: '/ شهرياً',
+        popular: 'الأكثر طلباً',
+        btnStart: 'اختر هذه الباقة',
+        p1Name: 'الباقة التجريبية',
+        p1Sar: 'حوالي 730 درهم / 745 ريال · 3 فيديوهات',
+        p1List: ['3 فيديوهات إعلانية مخصصة (15–30 ثانية)', 'مقاس عمودي 9:16 + أفقي 16:9', 'تعليق وترجمة خليجية أو إنجليزية', 'تسليم خلال 48 ساعة + تعديل مجاني'],
+        p2Name: 'باقة النمو الشهرية',
+        p2Sar: 'حوالي 1,830 درهم / 1,870 ريال شهرياً · 10 فيديوهات',
+        p2List: ['10 فيديوهات إعلانية مخصصة شهرياً', 'نسخ بدايات متعددة لاختبار الإعلانات A/B', 'تعليق صوتي طبيعي ومؤثرات صوتية', 'أولوية تسليم 24–48 ساعة + حقوق تجارية'],
+        p3Name: 'باقة الوكالات والمتاجر الكبرى',
+        p3Sar: 'حوالي 3,665 درهم / 3,745 ريال شهرياً · 25 فيديو',
+        p3List: ['25 فيديو إعلاني مخصص شهرياً', 'تسليم White-Label بدون شعار للوكالات', 'دعم العربية والإنجليزية والألمانية', 'مناسبة لوكالات التسويق ومتاجر سلة وشوبيفاي'],
+        stepTitle: 'كيف نعمل؟',
+        s1t: 'أرسل رابط منتج واحد',
+        s1d: 'رد على رسالتنا في واتساب أو إنستغرام أو الإيميل برابط منتج أو صورتين واضحتين.',
+        s2t: 'استلم عينتك المجانية',
+        s2d: 'خلال 24 ساعة تستلم إعلان فيديو مخصص (10–15 ثانية) لمنتجك الحقيقي.',
+        s3t: 'اعتمد ووسّع إعلاناتك',
+        s3d: 'عند إعجابك بالجودة، اختر باقتك عبر البطاقة أو Apple Pay واستلم إعلاناتك أسبوعياً.',
+        faqTitle: 'الأسئلة الشائعة',
+        f1q: 'هل أحتاج لإرسال المنتج بالشحن؟',
+        f1a: 'لا، صور المنتج الواضحة من متجرك تكفي تماماً لإنتاج مشاهد إعلانية احترافية.',
+        f2q: 'هل يمكن للوكالات إعادة بيع الفيديوهات لعملائها؟',
+        f2a: 'نعم، الفيديوهات بدون أي شعار أو علامة مائية ومع حقوق استخدام تجاري كاملة.',
+        f3q: 'ما طرق الدفع المتاحة؟',
+        f3a: 'Visa وMastercard وApple Pay أو فاتورة Payoneer للوكالات والشركات.',
+        cTitle: 'جاهز تشوف منتجك بجودة إعلانية سينمائية؟',
+        cDesc: 'أرسل رابط منتج واحد أو صورتين ونجهز لك عينة فيديو مجانية خلال 24 ساعة.',
+        cBtn: 'اطلب العينة المجانية الآن ←',
+        footerText: '© 2026 NoorClip AI Studio · إنتاج إعلانات الفيديو بالذكاء الاصطناعي · الإمارات، السعودية، قطر، الكويت وسنغافورة',
+      },
+      zh: {
+        dir: 'ltr',
+        navSamples: '样片展示',
+        navPricing: '套餐报价',
+        navFaq: '常见问题',
+        badge: '✨ 付款前免费拿你的真实产品定制 1 条 10–15 秒 AI 商业样片',
+        heroTitle: '无需数千美元棚拍，<span class="accent">定制电影级 AI 产品广告视频</span>',
+        heroDesc: '只需 2 张商品图，我们为你定制可用于 TikTok、Snapchat、Instagram Reels、Shopify 和 Amazon 的高转化商业视频，支持中 / 英 / 沙特阿语 / 德语。',
+        ctaFree: '免费定制 1 条专属样片 →',
+        ctaWatch: '查看 9:16 样片',
+        samplesTitle: '9:16 商业样片展示',
+        samplesSub: '无需寄样、无需高昂棚拍费——直接从产品图生成烟雾、水波焦散、黑金影棚等大片质感。',
+        sm1Tag: '沉香香水',
+        sm1Title: '中东奢华沉香香水广告大片',
+        sm1Desc: '哑光黑金水晶瓶、火山黑曜石、金色沉香烟雾——专为迪拜、沙特、卡塔尔、科威特香氛品牌打造。',
+        sm2Tag: '护肤医美',
+        sm2Title: '高端护肤精华与医美诊所视觉',
+        sm2Desc: '琥珀磨砂瓶、湿润洞石大理石、晨光水波焦散——适配护肤品牌、轻医美与高端诊所。',
+        sm3Tag: '珠宝腕表',
+        sm3Title: '高级珠宝与腕表商业短片',
+        sm3Desc: '18K 金祖母绿切割钻石项链配玫瑰金腕表，黑曜石天鹅绒聚光灯质感，直投 Reels / Snap。',
+        whyTitle: '专为高毛利品牌与海外代运营机构打造',
+        whySub: '导演级 AI 视觉 + 极速 A/B 测试多开头变体，成本仅本地棚拍的 1/5。',
+        w1t: '无需邮寄实物样品',
+        w1d: '直接用官网或 IG 现有产品图生成烟雾、光影、微距液体与真实商业场景。',
+        w2t: '中 / 英 / 阿 / 德多语本地化',
+        w2d: '地道口音旁白与高冲击力动态字幕，严格贴合中东、新加坡与欧美审美。',
+        w3t: '24–48 小时极速交付',
+        w3d: '每周测试 5 倍以上的广告创意钩子，无需苦等摄影棚档期。',
+        w4t: '无水印 + 完整商用权',
+        w4d: '支持机构白标转卖，信用卡 / Apple Pay / Payoneer 美元欧元安全结算。',
+        priceTitle: '透明套餐报价',
+        priceSub: '无隐藏费用，月付套餐可随时暂停。',
+        oneTime: '一次性试单',
+        perMo: '/ 月',
+        popular: '最划算',
+        btnStart: '选择此套餐',
+        p1Name: '试单包 · 3 条定制大片',
+        p1Sar: '约 ¥1,430 · 含竖屏+横屏双版本',
+        p1List: ['3 条定制 AI 产品商业视频（15–30s）', '同时导出 9:16 竖屏 + 16:9 横屏', '支持中 / 英 / 沙特阿语字幕配音', '48 小时交付 + 1 次免费修改'],
+        p2Name: '品牌月付包 · 10 条/月',
+        p2Sar: '约 ¥3,600 / 月 · 持续测爆款',
+        p2List: ['10 条定制 AI 产品广告视频 / 月', '提供多开头钩子做广告 A/B 测试', '自然本地口音配音 + 电影感音效', '24–48h 优先交付 + 完整商用权'],
+        p3Name: '机构白标包 · 25 条/月',
+        p3Sar: '约 ¥7,200 / 月 · 代理商专享',
+        p3List: ['25 条定制 AI 产品广告视频 / 月', '无任何水印，支持机构白标交付给客户', '中 / 英 / 阿 / 德多语种本地化', '适配迪拜 / 新加坡 / 欧美代运营机构'],
+        stepTitle: '3 步合作流程',
+        s1t: '发 1 个产品链接',
+        s1d: '直接回复我们的 WhatsApp / IG 私信或邮件，发 1 个产品链接或 2 张清晰图。',
+        s2t: '24 小时收免费样片',
+        s2d: '我们直接用你的真实商品免费定制 1 条 10–15 秒 AI 广告样片。',
+        s3t: '满意后再下单放量',
+        s3d: '确认画质满意后通过信用卡 / Apple Pay / Payoneer 结算，按周持续出片。',
+        faqTitle: '常见问题',
+        f1q: '需要我把实物寄给你们拍摄吗？',
+        f1a: '完全不需要，直接使用你网站或 Instagram 上现有的清晰产品图即可。',
+        f2q: '代运营机构可以白标转卖给自己的客户吗？',
+        f2a: '可以，交付无水印高清 MP4 母片，附带完整商业使用权。',
+        f3q: '支持哪些收款方式？',
+        f3a: '支持 Visa、Mastercard、Apple Pay 或 Payoneer 美元 / 欧元发票结算。',
+        cTitle: '想看看你的真实产品拍成电影级广告是什么效果？',
+        cDesc: '发 1 个商品链接或 2 张清晰图，24 小时内免费发回 1 条专属 10–15 秒样片。',
+        cBtn: '免费领取专属样片 →',
+        footerText: '© 2026 NoorClip AI Studio · 全球定制 AI 商业产品视频工作室 · 阿联酋 / 沙特 / 卡塔尔 / 科威特 / 新加坡',
+      }
+    };
+
+    function applyLang(lang) {
+      const t = I18N[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      document.querySelectorAll('[data-i18n]').forEach(el => { if (t[el.dataset.i18n]) el.textContent = t[el.dataset.i18n]; });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => { if (t[el.dataset.i18nHtml]) el.innerHTML = t[el.dataset.i18nHtml]; });
+      document.querySelectorAll('[data-i18n-list]').forEach(ul => {
+        ul.innerHTML = (t[ul.dataset.i18nList] || []).map(x => `<li>${x}</li>`).join('');
+      });
+
+      const freeLink = contactHref('Free 10-15s Custom AI Video Sample Request', 'Hi NoorClip team, please send me a free 10-15s custom AI commercial sample. Product link/photo: ');
+      document.getElementById('cta-primary').href = freeLink;
+      document.getElementById('cta-bottom').href = freeLink;
+      document.getElementById('pay-starter').href = CONFIG.checkoutStarter || contactHref('Order Starter Pack ($199 / 3 Videos)', 'Hi NoorClip team, I want to order the $199 Starter Pack (3 custom AI commercials).');
+      document.getElementById('pay-growth').href = CONFIG.checkoutGrowth || contactHref('Order Growth Pack ($499/mo / 10 Videos)', 'Hi NoorClip team, I want to order the $499/mo Growth Pack (10 custom AI commercials).');
+      document.getElementById('pay-scale').href = CONFIG.checkoutScale || contactHref('Order Scale Agency Pack ($999/mo / 25 Videos)', 'Hi NoorClip team, I want to order the $999/mo Scale White-Label Pack (25 custom AI commercials).');
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+    applyLang('en');
+  </script>
+</body>
+</html>
